@@ -7,3 +7,15 @@ openclaw.json
 *credential*
 *secret*
 *token*
+
+# Logs, backups, and editor artifacts — may contain secrets or be irrelevant
+*.log
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.history/
+*.history
