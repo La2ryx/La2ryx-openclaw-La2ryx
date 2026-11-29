@@ -1,0 +1,9 @@
+# Sensitive config files — NEVER commit these
+openclaw.json
+.env
+.env.*
+*.key
+*.pem
+*credential*
+*secret*
+*token*
