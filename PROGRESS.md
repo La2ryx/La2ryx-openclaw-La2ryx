@@ -2,6 +2,8 @@
 
 > 👞 Live checklist maintained by Luscious Leftfoot-bot
 > **Last updated:** 2026-12-01
+>
+> **See also:** [`ASSIGNMENT_PROGRESS.md`](ASSIGNMENT_PROGRESS.md) — tracks "My Agent, My Way" rubric items separately
 
 ---
 
@@ -106,6 +108,25 @@
 
 ---
 
+## Phase 7: Assignment Skills & Agent Briefings ✅ Complete
+
+> **Goal:** Create `.openclaw/` agent briefings, `SKILLS_DESIGN.md`, and 2 custom skills per the "My Agent, My Way" assignment.
+
+| # | Task | Status | Date | Notes |
+|---|---|---|---|---|
+| 7.1 | Create `.openclaw/` directory with 5 briefing files | ✅ | 2026-12-01 | `IDENTITY.md`, `SOUL.md`, `AGENTS.md`, `USER.md`, `TOOLS.md` |
+| 7.2 | Enrich `.openclaw/AGENTS.md` with privacy & stop-and-ask rules | ✅ | 2026-12-01 | 2 privacy rules + 3 stop-and-ask rules |
+| 7.3 | Enrich `.openclaw/SOUL.md` with ask-vs-act & tone guide | ✅ | 2026-12-01 | Concrete decision guidance added |
+| 7.4 | Enrich `.openclaw/USER.md` with role, projects, goals | ✅ | 2026-12-01 | 4Geeks student context filled in |
+| 7.5 | Create `.openclaw/TOOLS.md` with service defaults | ✅ | 2026-12-01 | Telegram, Drive, Calendar conventions |
+| 7.6 | Write `SKILLS_DESIGN.md` (Q1/Q2/Q3 for each skill) | ✅ | 2026-12-01 | Committed before skill implementation |
+| 7.7 | Create **Journal Entry Logger** skill (`SKILL.md` + `prompt.md`) | ✅ | 2026-12-01 | Appends dated entry to Google Drive journal |
+| 7.8 | Create **Milestone Tracker** skill (`SKILL.md` + `prompt.md`) | ✅ | 2026-12-01 | Creates Drive doc + Calendar event + Telegram reply |
+| 7.9 | Create `ASSIGNMENT_PROGRESS.md` | ✅ | 2026-12-01 | Tracks rubric items & validation evidence |
+| 7.10 | Update `PLAN.md` tree with new files | ✅ | 2026-12-01 | File structure diagram updated |
+
+---
+
 ## 📈 Summary
 
 | Phase | Total Tasks | ✅ Done | ☐ Remaining | Progress |
@@ -117,7 +138,8 @@
 | Phase 4: Google Services | 7 | **7** | 0 | 🟢 100% |
 | Phase 5: E2E Workflow | 7 | **7** | 0 | 🟢 100% |
 | Phase 6: Deliverable | 6 | **6** | 0 | 🟢 100% |
-| **Total** | **40** | **40** | **0** | 🟢 **100%** |
+| Phase 7: Assignment Skills & Briefings | 10 | **10** | 0 | 🟢 100% |
+| **Total** | **50** | **50** | **0** | 🟢 **100%** |
 
 ---
 
