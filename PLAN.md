@@ -39,15 +39,29 @@ User (Telegram) ──> OpenClaw Agent ──> Zapier MCP ──> Google Drive (
 
 ```
 La2ryx-openclaw-La2ryx/
-├── AGENTS.md          # Agent config: model, provider, init status
-├── BOOTSTRAP.md       # Workspace init marker
-├── IDENTITY.md        # Agent persona: Luscious Leftfoot-bot (👞)
-├── README.md          # ✅ Expanded project README
-├── SOUL.md            # Core values, drives, purpose
-├── USER.md            # User profile & setup
-├── PLAN.md            # This project plan
-├── PROGRESS.md        # Live checklist tracker (✅ updated as work is done)
-├── .gitignore         # Ignores secrets, tokens, credentials, .env
+├── AGENTS.md              # Agent config: model, provider, init status
+├── BOOTSTRAP.md           # Workspace init marker
+├── IDENTITY.md            # Agent persona: Luscious Leftfoot-bot (👞)
+├── README.md              # ✅ Expanded project README
+├── SOUL.md                # Core values, drives, purpose
+├── USER.md                # User profile & setup
+├── PLAN.md                # This project plan
+├── PROGRESS.md            # Live checklist tracker (✅ updated as work is done)
+├── SKILLS_DESIGN.md       # Custom skill design doc (pre-implementation)
+├── .gitignore             # Ignores secrets, tokens, credentials, .env
+├── .openclaw/             # Agent runtime briefings (loaded before actions)
+│   ├── IDENTITY.md        # Agent persona (non-generic)
+│   ├── SOUL.md            # Concrete personality, ask-vs-act, tone
+│   ├── AGENTS.md          # Hard limits, privacy rules, stop-and-ask rules
+│   ├── USER.md            # Real student context: role, projects, goals
+│   └── TOOLS.md           # Connected services, defaults, when-to-use
+├── skills/                # Custom OpenClaw skills
+│   ├── journal-entry-logger/
+│   │   ├── SKILL.md       # Skill spec + workflow
+│   │   └── prompt.md      # Skill execution prompt
+│   └── milestone-tracker/
+│       ├── SKILL.md       # Skill spec + workflow
+│       └── prompt.md      # Skill execution prompt
 └── openclaw-connection/   # 📁 Submission deliverable folder
     ├── notes.md           # Configuration notes (5–10 lines)
     ├── screenshots/       # 📸 Evidence screenshots
