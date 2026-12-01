@@ -1,12 +1,12 @@
 # 🗺️ Project Plan: La2ryx-openclaw-La2ryx
 
-> Crafted by 👞 Luscious Leftfoot-bot — updated 2026-11-29
+> Crafted by 👞 Luscious Leftfoot-bot — updated 2026-12-01
 
 ---
 
 ## 1. 🎯 Project Overview
 
-**La2ryx-openclaw-La2ryx** is a **4Geeks Academy project submission** demonstrating how to configure an [OpenClaw](https://github.com/cline/cline) AI agent with external service integrations — **Telegram**, **Google Drive**, and **Google Calendar** — connected via the **Zapier MCP**.
+**La2ryx-openclaw-La2ryx** is a **4Geeks Academy project submission** demonstrating how to configure an [OpenClaw](https://github.com/openclaw/openclaw) AI agent with external service integrations — **Telegram**, **Google Drive**, and **Google Calendar** — connected via the **Zapier MCP**.
 
 This is a **configuration-only** project: there's no application codebase to build. The deliverable proves that an OpenClaw agent is wired to all three services and can execute an end-to-end workflow on a single user request.
 

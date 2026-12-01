@@ -8,6 +8,9 @@ openclaw.json
 *secret*
 *token*
 
+# Utility scripts — local tools, not part of deliverable
+capture_screenshots.py
+
 # Logs, backups, and editor artifacts — may contain secrets or be irrelevant
 *.log
 *.bak
